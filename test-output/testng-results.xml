@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="11" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-30T14:20:06 IST" name="RestAPI_Suite" finished-at="2026-01-30T14:20:22 IST" duration-ms="15921">
+    <groups>
+      <group name="all">
+        <method signature="DELETE_DeleteObject.test_DeleteObject()[pri:0, instance:http.requests.DELETE_DeleteObject@6a78afa0]" name="test_DeleteObject" class="http.requests.DELETE_DeleteObject"/>
+        <method signature="GET_GetSingleObject.test_GetSingleObject()[pri:0, instance:http.requests.GET_GetSingleObject@2f4948e4]" name="test_GetSingleObject" class="http.requests.GET_GetSingleObject"/>
+        <method signature="GET_ListOfAllObjects.test_ListOfAllObjects()[pri:0, instance:http.requests.GET_ListOfAllObjects@1f2586d6]" name="test_ListOfAllObjects" class="http.requests.GET_ListOfAllObjects"/>
+        <method signature="GET_ListOfObjectsByIds.test_ListOfObjectsByIds()[pri:0, instance:http.requests.GET_ListOfObjectsByIds@10683d9d]" name="test_ListOfObjectsByIds" class="http.requests.GET_ListOfObjectsByIds"/>
+        <method signature="PATCH_PartiallyUpdateObject.test_PartiallyUpdateObject()[pri:0, instance:http.requests.PATCH_PartiallyUpdateObject@3fc2959f]" name="test_PartiallyUpdateObject" class="http.requests.PATCH_PartiallyUpdateObject"/>
+        <method signature="POST_AddObject.test_AddObjectWithHashMap()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" name="test_AddObjectWithHashMap" class="http.requests.POST_AddObject"/>
+        <method signature="POST_AddObject.test_AddObjectWithJSONLibrary()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" name="test_AddObjectWithJSONLibrary" class="http.requests.POST_AddObject"/>
+        <method signature="POST_AddObject.test_AddObjectWithPOJO()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" name="test_AddObjectWithPOJO" class="http.requests.POST_AddObject"/>
+        <method signature="PUT_UpdateObject.test_UpdateObject()[pri:0, instance:http.requests.PUT_UpdateObject@6989da5e]" name="test_UpdateObject" class="http.requests.PUT_UpdateObject"/>
+        <method signature="FieldsInGiven.test_FieldsInGiven()[pri:0, instance:restapi.website.given.FieldsInGiven@7586beff]" name="test_FieldsInGiven" class="restapi.website.given.FieldsInGiven"/>
+        <method signature="GETParseResponse.responseValidationWithResponseObject()[pri:0, instance:restapi.website.then.GETParseResponse@dd05255]" name="responseValidationWithResponseObject" class="restapi.website.then.GETParseResponse"/>
+        <method signature="GETParseResponse.responseValidationWithThen()[pri:0, instance:restapi.website.then.GETParseResponse@dd05255]" name="responseValidationWithThen" class="restapi.website.then.GETParseResponse"/>
+      </group> <!-- all -->
+      <group name="http requests">
+        <method signature="DELETE_DeleteObject.test_DeleteObject()[pri:0, instance:http.requests.DELETE_DeleteObject@6a78afa0]" name="test_DeleteObject" class="http.requests.DELETE_DeleteObject"/>
+        <method signature="GET_GetSingleObject.test_GetSingleObject()[pri:0, instance:http.requests.GET_GetSingleObject@2f4948e4]" name="test_GetSingleObject" class="http.requests.GET_GetSingleObject"/>
+        <method signature="GET_ListOfAllObjects.test_ListOfAllObjects()[pri:0, instance:http.requests.GET_ListOfAllObjects@1f2586d6]" name="test_ListOfAllObjects" class="http.requests.GET_ListOfAllObjects"/>
+        <method signature="GET_ListOfObjectsByIds.test_ListOfObjectsByIds()[pri:0, instance:http.requests.GET_ListOfObjectsByIds@10683d9d]" name="test_ListOfObjectsByIds" class="http.requests.GET_ListOfObjectsByIds"/>
+        <method signature="PATCH_PartiallyUpdateObject.test_PartiallyUpdateObject()[pri:0, instance:http.requests.PATCH_PartiallyUpdateObject@3fc2959f]" name="test_PartiallyUpdateObject" class="http.requests.PATCH_PartiallyUpdateObject"/>
+        <method signature="POST_AddObject.test_AddObjectWithHashMap()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" name="test_AddObjectWithHashMap" class="http.requests.POST_AddObject"/>
+        <method signature="POST_AddObject.test_AddObjectWithJSONLibrary()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" name="test_AddObjectWithJSONLibrary" class="http.requests.POST_AddObject"/>
+        <method signature="POST_AddObject.test_AddObjectWithPOJO()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" name="test_AddObjectWithPOJO" class="http.requests.POST_AddObject"/>
+        <method signature="PUT_UpdateObject.test_UpdateObject()[pri:0, instance:http.requests.PUT_UpdateObject@6989da5e]" name="test_UpdateObject" class="http.requests.PUT_UpdateObject"/>
+      </group> <!-- http requests -->
+    </groups>
+    <test started-at="2026-01-30T14:20:06 IST" name="RestAPI_Packages" finished-at="2026-01-30T14:20:22 IST" duration-ms="15921">
+      <class name="http.requests.DELETE_DeleteObject">
+        <test-method signature="test_DeleteObject()[pri:0, instance:http.requests.DELETE_DeleteObject@6a78afa0]" started-at="2026-01-30T14:20:13 IST" name="test_DeleteObject" finished-at="2026-01-30T14:20:16 IST" duration-ms="2440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_DeleteObject -->
+      </class> <!-- http.requests.DELETE_DeleteObject -->
+      <class name="http.requests.GET_ListOfObjectsByIds">
+        <test-method signature="test_ListOfObjectsByIds()[pri:0, instance:http.requests.GET_ListOfObjectsByIds@10683d9d]" started-at="2026-01-30T14:20:18 IST" name="test_ListOfObjectsByIds" finished-at="2026-01-30T14:20:18 IST" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_ListOfObjectsByIds -->
+      </class> <!-- http.requests.GET_ListOfObjectsByIds -->
+      <class name="http.requests.PATCH_PartiallyUpdateObject">
+        <test-method signature="test_PartiallyUpdateObject()[pri:0, instance:http.requests.PATCH_PartiallyUpdateObject@3fc2959f]" started-at="2026-01-30T14:20:18 IST" name="test_PartiallyUpdateObject" finished-at="2026-01-30T14:20:18 IST" duration-ms="433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_PartiallyUpdateObject -->
+      </class> <!-- http.requests.PATCH_PartiallyUpdateObject -->
+      <class name="http.requests.PUT_UpdateObject">
+        <test-method signature="test_UpdateObject()[pri:0, instance:http.requests.PUT_UpdateObject@6989da5e]" started-at="2026-01-30T14:20:21 IST" name="test_UpdateObject" finished-at="2026-01-30T14:20:22 IST" duration-ms="571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_UpdateObject -->
+      </class> <!-- http.requests.PUT_UpdateObject -->
+      <class name="restapi.website.then.GETParseResponse">
+        <test-method signature="responseValidationWithResponseObject()[pri:0, instance:restapi.website.then.GETParseResponse@dd05255]" started-at="2026-01-30T14:20:16 IST" name="responseValidationWithResponseObject" finished-at="2026-01-30T14:20:16 IST" duration-ms="501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- responseValidationWithResponseObject -->
+        <test-method signature="responseValidationWithThen()[pri:0, instance:restapi.website.then.GETParseResponse@dd05255]" started-at="2026-01-30T14:20:16 IST" name="responseValidationWithThen" finished-at="2026-01-30T14:20:17 IST" duration-ms="730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- responseValidationWithThen -->
+      </class> <!-- restapi.website.then.GETParseResponse -->
+      <class name="restapi.website.given.FieldsInGiven">
+        <test-method signature="test_FieldsInGiven()[pri:0, instance:restapi.website.given.FieldsInGiven@7586beff]" started-at="2026-01-30T14:20:06 IST" name="test_FieldsInGiven" finished-at="2026-01-30T14:20:13 IST" duration-ms="7227" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code <200> but was <400>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code <200> but was <400>.
+
+at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:516)
+at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:714)
+at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:139)
+at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:147)
+at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+at restapi.website.given.FieldsInGiven.test_FieldsInGiven(FieldsInGiven.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_FieldsInGiven -->
+      </class> <!-- restapi.website.given.FieldsInGiven -->
+      <class name="http.requests.GET_ListOfAllObjects">
+        <test-method signature="test_ListOfAllObjects()[pri:0, instance:http.requests.GET_ListOfAllObjects@1f2586d6]" started-at="2026-01-30T14:20:17 IST" name="test_ListOfAllObjects" finished-at="2026-01-30T14:20:18 IST" duration-ms="444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_ListOfAllObjects -->
+      </class> <!-- http.requests.GET_ListOfAllObjects -->
+      <class name="http.requests.POST_AddObject">
+        <test-method signature="test_AddObjectWithHashMap()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" started-at="2026-01-30T14:20:18 IST" name="test_AddObjectWithHashMap" finished-at="2026-01-30T14:20:20 IST" duration-ms="1460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_AddObjectWithHashMap -->
+        <test-method signature="test_AddObjectWithJSONLibrary()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" started-at="2026-01-30T14:20:20 IST" name="test_AddObjectWithJSONLibrary" finished-at="2026-01-30T14:20:20 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_AddObjectWithJSONLibrary -->
+        <test-method signature="test_AddObjectWithPOJO()[pri:0, instance:http.requests.POST_AddObject@5aa9e4eb]" started-at="2026-01-30T14:20:20 IST" name="test_AddObjectWithPOJO" finished-at="2026-01-30T14:20:21 IST" duration-ms="588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_AddObjectWithPOJO -->
+      </class> <!-- http.requests.POST_AddObject -->
+      <class name="http.requests.GET_GetSingleObject">
+        <test-method signature="test_GetSingleObject()[pri:0, instance:http.requests.GET_GetSingleObject@2f4948e4]" started-at="2026-01-30T14:20:17 IST" name="test_GetSingleObject" finished-at="2026-01-30T14:20:17 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_GetSingleObject -->
+      </class> <!-- http.requests.GET_GetSingleObject -->
+    </test> <!-- RestAPI_Packages -->
+  </suite> <!-- RestAPI_Suite -->
+</testng-results>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [RestAPI_Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="RestAPI_Packages(failed)">
+    <groups>
+      <run>
+        <include name="all"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="restapi.website.given.FieldsInGiven">
+        <methods>
+          <include name="test_FieldsInGiven"/>
+        </methods>
+      </class> <!-- restapi.website.given.FieldsInGiven -->
+    </classes>
+  </test> <!-- RestAPI_Packages(failed) -->
+</suite> <!-- Failed suite [RestAPI_Suite] -->

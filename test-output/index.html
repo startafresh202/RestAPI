@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-RestAPI_Suite" class="navigator-link">
+              <span class="suite-name border-failed">RestAPI_Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-RestAPI_Suite" class="navigator-link ">
+                    <span>D:\eclipse\use_this-workspace\RestAPI_project\RestAPI_project_testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-RestAPI_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-RestAPI_Suite" class="navigator-link ">
+                    <span>2 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-RestAPI_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-RestAPI_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-RestAPI_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-RestAPI_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">12 methods, 1 failed,   11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-RestAPI_Suite" class="hide-methods failed suite-RestAPI_Suite"> (hide)</a> <!-- hide-methods failed suite-RestAPI_Suite -->
+                      <a href="#" panel-name="suite-RestAPI_Suite" class="show-methods failed suite-RestAPI_Suite"> (show)</a> <!-- show-methods failed suite-RestAPI_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-RestAPI_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="restapi.website.given.FieldsInGiven" class="method navigator-link" hash-for-method="test_FieldsInGiven">test_FieldsInGiven</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-RestAPI_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-RestAPI_Suite" class="hide-methods passed suite-RestAPI_Suite"> (hide)</a> <!-- hide-methods passed suite-RestAPI_Suite -->
+                      <a href="#" panel-name="suite-RestAPI_Suite" class="show-methods passed suite-RestAPI_Suite"> (show)</a> <!-- show-methods passed suite-RestAPI_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-RestAPI_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="restapi.website.then.GETParseResponse" class="method navigator-link" hash-for-method="responseValidationWithResponseObject">responseValidationWithResponseObject</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="restapi.website.then.GETParseResponse" class="method navigator-link" hash-for-method="responseValidationWithThen">responseValidationWithThen</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.POST_AddObject" class="method navigator-link" hash-for-method="test_AddObjectWithHashMap">test_AddObjectWithHashMap</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.POST_AddObject" class="method navigator-link" hash-for-method="test_AddObjectWithJSONLibrary">test_AddObjectWithJSONLibrary</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.POST_AddObject" class="method navigator-link" hash-for-method="test_AddObjectWithPOJO">test_AddObjectWithPOJO</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.DELETE_DeleteObject" class="method navigator-link" hash-for-method="test_DeleteObject">test_DeleteObject</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.GET_GetSingleObject" class="method navigator-link" hash-for-method="test_GetSingleObject">test_GetSingleObject</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.GET_ListOfAllObjects" class="method navigator-link" hash-for-method="test_ListOfAllObjects">test_ListOfAllObjects</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.GET_ListOfObjectsByIds" class="method navigator-link" hash-for-method="test_ListOfObjectsByIds">test_ListOfObjectsByIds</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.PATCH_PartiallyUpdateObject" class="method navigator-link" hash-for-method="test_PartiallyUpdateObject">test_PartiallyUpdateObject</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RestAPI_Suite" title="http.requests.PUT_UpdateObject" class="method navigator-link" hash-for-method="test_UpdateObject">test_UpdateObject</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-RestAPI_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-RestAPI_Suite" class="panel RestAPI_Suite">
+          <div class="suite-RestAPI_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">restapi.website.given.FieldsInGiven</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_FieldsInGiven">
+                  </a> <!-- test_FieldsInGiven -->
+                  <span class="method-name">test_FieldsInGiven</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;200&gt; but was &lt;400&gt;.
+
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:516)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:714)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:139)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:147)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at restapi.website.given.FieldsInGiven.test_FieldsInGiven(FieldsInGiven.java:29)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-failed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">http.requests.PUT_UpdateObject</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_UpdateObject">
+                  </a> <!-- test_UpdateObject -->
+                  <span class="method-name">test_UpdateObject</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">http.requests.POST_AddObject</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_AddObjectWithHashMap">
+                  </a> <!-- test_AddObjectWithHashMap -->
+                  <span class="method-name">test_AddObjectWithHashMap</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_AddObjectWithJSONLibrary">
+                  </a> <!-- test_AddObjectWithJSONLibrary -->
+                  <span class="method-name">test_AddObjectWithJSONLibrary</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_AddObjectWithPOJO">
+                  </a> <!-- test_AddObjectWithPOJO -->
+                  <span class="method-name">test_AddObjectWithPOJO</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">http.requests.GET_GetSingleObject</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_GetSingleObject">
+                  </a> <!-- test_GetSingleObject -->
+                  <span class="method-name">test_GetSingleObject</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">restapi.website.then.GETParseResponse</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="responseValidationWithResponseObject">
+                  </a> <!-- responseValidationWithResponseObject -->
+                  <span class="method-name">responseValidationWithResponseObject</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="responseValidationWithThen">
+                  </a> <!-- responseValidationWithThen -->
+                  <span class="method-name">responseValidationWithThen</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">http.requests.PATCH_PartiallyUpdateObject</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_PartiallyUpdateObject">
+                  </a> <!-- test_PartiallyUpdateObject -->
+                  <span class="method-name">test_PartiallyUpdateObject</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">http.requests.GET_ListOfAllObjects</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_ListOfAllObjects">
+                  </a> <!-- test_ListOfAllObjects -->
+                  <span class="method-name">test_ListOfAllObjects</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">http.requests.DELETE_DeleteObject</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_DeleteObject">
+                  </a> <!-- test_DeleteObject -->
+                  <span class="method-name">test_DeleteObject</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+          <div class="suite-RestAPI_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">http.requests.GET_ListOfObjectsByIds</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_ListOfObjectsByIds">
+                  </a> <!-- test_ListOfObjectsByIds -->
+                  <span class="method-name">test_ListOfObjectsByIds</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RestAPI_Suite-class-passed -->
+        </div> <!-- panel RestAPI_Suite -->
+        <div panel-name="test-xml-RestAPI_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\eclipse\use_this-workspace\RestAPI_project\RestAPI_project_testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;RestAPI_Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;groups&gt;
+    &lt;run&gt;
+      &lt;include name=&quot;all&quot;/&gt;
+    &lt;/run&gt;
+  &lt;/groups&gt;
+  &lt;groups&gt;
+    &lt;run&gt;
+      &lt;include name=&quot;all&quot;/&gt;
+    &lt;/run&gt;
+  &lt;/groups&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;RestAPI_Packages&quot;&gt;
+    &lt;packages&gt;
+      &lt;package name=&quot;http.requests&quot;/&gt;
+    &lt;/packages&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;restapi.website.given.FieldsInGiven&quot;/&gt;
+      &lt;class name=&quot;restapi.website.then.GETParseResponse&quot;/&gt;
+      &lt;class name=&quot;http.requests.DELETE_DeleteObject&quot;/&gt;
+      &lt;class name=&quot;http.requests.GET_GetSingleObject&quot;/&gt;
+      &lt;class name=&quot;http.requests.GET_ListOfAllObjects&quot;/&gt;
+      &lt;class name=&quot;http.requests.GET_ListOfObjectsByIds&quot;/&gt;
+      &lt;class name=&quot;http.requests.PATCH_PartiallyUpdateObject&quot;/&gt;
+      &lt;class name=&quot;http.requests.POJO&quot;/&gt;
+      &lt;class name=&quot;http.requests.POJONested&quot;/&gt;
+      &lt;class name=&quot;http.requests.POST_AddObject&quot;/&gt;
+      &lt;class name=&quot;http.requests.PUT_UpdateObject&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- RestAPI_Packages --&gt;
+&lt;/suite&gt; &lt;!-- RestAPI_Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-RestAPI_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for RestAPI_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">RestAPI_Packages (11 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-RestAPI_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for RestAPI_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">all</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">responseValidationWithResponseObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">responseValidationWithThen</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_AddObjectWithHashMap</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_AddObjectWithJSONLibrary</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_AddObjectWithPOJO</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_DeleteObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_FieldsInGiven</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_GetSingleObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_ListOfAllObjects</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_ListOfObjectsByIds</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_PartiallyUpdateObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_UpdateObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">http requests</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_AddObjectWithHashMap</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_AddObjectWithJSONLibrary</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_AddObjectWithPOJO</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_DeleteObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_GetSingleObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_ListOfAllObjects</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_ListOfObjectsByIds</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_PartiallyUpdateObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_UpdateObject</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-RestAPI_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for RestAPI_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_RestAPI_Suite');
+function tableData_RestAPI_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(12);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'test_FieldsInGiven')
+data.setCell(0, 2, 'restapi.website.given.FieldsInGiven')
+data.setCell(0, 3, 7227);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'test_DeleteObject')
+data.setCell(1, 2, 'http.requests.DELETE_DeleteObject')
+data.setCell(1, 3, 2440);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'test_AddObjectWithHashMap')
+data.setCell(2, 2, 'http.requests.POST_AddObject')
+data.setCell(2, 3, 1460);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'responseValidationWithThen')
+data.setCell(3, 2, 'restapi.website.then.GETParseResponse')
+data.setCell(3, 3, 730);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'test_AddObjectWithPOJO')
+data.setCell(4, 2, 'http.requests.POST_AddObject')
+data.setCell(4, 3, 588);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'test_UpdateObject')
+data.setCell(5, 2, 'http.requests.PUT_UpdateObject')
+data.setCell(5, 3, 571);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'test_AddObjectWithJSONLibrary')
+data.setCell(6, 2, 'http.requests.POST_AddObject')
+data.setCell(6, 3, 533);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'responseValidationWithResponseObject')
+data.setCell(7, 2, 'restapi.website.then.GETParseResponse')
+data.setCell(7, 3, 501);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'test_ListOfAllObjects')
+data.setCell(8, 2, 'http.requests.GET_ListOfAllObjects')
+data.setCell(8, 3, 444);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'test_PartiallyUpdateObject')
+data.setCell(9, 2, 'http.requests.PATCH_PartiallyUpdateObject')
+data.setCell(9, 3, 433);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'test_ListOfObjectsByIds')
+data.setCell(10, 2, 'http.requests.GET_ListOfObjectsByIds')
+data.setCell(10, 3, 405);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'test_GetSingleObject')
+data.setCell(11, 2, 'http.requests.GET_GetSingleObject')
+data.setCell(11, 3, 357);
+window.suiteTableData['RestAPI_Suite']= { tableData: data, tableDiv: 'times-div-RestAPI_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 15 seconds</span>
+              <div id="times-div-RestAPI_Suite">
+              </div> <!-- times-div-RestAPI_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-RestAPI_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for RestAPI_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-RestAPI_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-RestAPI_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">restapi.website.given.FieldsInGiven</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">test_FieldsInGiven</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">http.requests.DELETE_DeleteObject</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">test_DeleteObject</span>
+                <span class="method-start">7262 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">restapi.website.then.GETParseResponse</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">responseValidationWithResponseObject</span>
+                <span class="method-start">9706 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">responseValidationWithThen</span>
+                <span class="method-start">10211 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">http.requests.GET_GetSingleObject</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">test_GetSingleObject</span>
+                <span class="method-start">10946 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">http.requests.GET_ListOfAllObjects</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">test_ListOfAllObjects</span>
+                <span class="method-start">11308 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">http.requests.GET_ListOfObjectsByIds</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">test_ListOfObjectsByIds</span>
+                <span class="method-start">11756 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">http.requests.PATCH_PartiallyUpdateObject</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">test_PartiallyUpdateObject</span>
+                <span class="method-start">12166 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">http.requests.POST_AddObject</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">test_AddObjectWithHashMap</span>
+                <span class="method-start">12603 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">test_AddObjectWithJSONLibrary</span>
+                <span class="method-start">14086 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">test_AddObjectWithPOJO</span>
+                <span class="method-start">14622 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">http.requests.PUT_UpdateObject</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">test_UpdateObject</span>
+                <span class="method-start">15217 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
